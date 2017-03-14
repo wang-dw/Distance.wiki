@@ -17,3 +17,11 @@ The ultrasonic sensor works by emitting an ultrasound at 40 kHz. It travels thro
 ### Issues
 
 ### Citations
+**Ultrasonic Sensor** (Accessed: 2/19/17)
+* https://www.sunfounder.com/wiki/index.php?title=Ultrasonic_Module
+* https://www.arduino.cc/en/Tutorial/Ping
+
+**LCD** (Accessed: 3/12/17)
+* http://www.instructables.com/id/Arduino-LCD-Project-for-Measuring-Distance/
+* http://www.alliedelec.com/m/d/2e7b71edaeae8a190718d7e8ab392502.pdf
+* https://www.arduino.cc/en/Tutorial/LiquidCrystalDisplay
