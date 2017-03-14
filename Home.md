@@ -13,7 +13,7 @@ The ultrasonic sensor works by emitting an ultrasound at 40 kHz. It travels thro
 * Breadboard
 
 ### Connecting Components
-
+![](https://github.com/wang-dw/Distance/blob/master/Media/Setup.png)
 ### Issues
 
 ### Citations
