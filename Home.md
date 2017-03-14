@@ -14,7 +14,10 @@ The ultrasonic sensor works by emitting an ultrasound at 40 kHz. It travels thro
 
 ### Connecting Components
 ![](https://github.com/wang-dw/Distance/blob/master/Media/Setup.png)
+The components are connected together as shown in the diagram. 
+
 ### Issues
+There wasn't too many issues with this. The only thing is the contrast of the LCD which could be changed with a potentiometer and resistors but I did not have a potentiometer with me at the time.
 
 ### Citations
 **Ultrasonic Sensor** (Accessed: 2/19/17)
