@@ -9,6 +9,7 @@ The ultrasonic sensor works by emitting an ultrasound at 40 kHz. It travels thro
 * Arduino Uno
 * HC-SR04 Ultrasonic sensor
 * 16x2 LCD
+* Breadboard
 
 ### Connecting Components
 
