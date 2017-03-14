@@ -2,11 +2,13 @@
 
 ## Ultrasonic Ranging sensor
 
-### Introduction
-
 ### How it Works
+The ultrasonic sensor works by emitting an ultrasound at 40 kHz. It travels through the air and will bounce back once it collides with an object resulting in a travel time. Using the travel time and the speed of sound, you can calculate the distance by multiplying the travel time by the speed of sound and dividing it by 2.
 
 ### Parts Required
+* Arduino Uno
+* HC-SR04 Ultrasonic sensor
+* 16x2 LCD
 
 ### Connecting Components
 
