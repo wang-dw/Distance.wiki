@@ -11,6 +11,7 @@ The ultrasonic sensor works by emitting an ultrasound at 40 kHz. It travels thro
 * HC-SR04 Ultrasonic sensor
 * 16x2 LCD
 * Breadboard
+The components I will be using are the the SunFounder HC-SR04 Ultrasonic Module, OSEPP 16x2 LCD Display, and the Arduino Uno.
 
 ### Connecting Components
 ![](https://github.com/wang-dw/Distance/blob/master/Media/Setup.png)
