@@ -18,6 +18,9 @@ The components I will be using are the the SunFounder HC-SR04 Ultrasonic Module,
 ![](https://github.com/wang-dw/Distance/blob/master/Media/Setup.png)
 The components are connected together as shown in the diagram. 
 
+### Code
+
+
 ### Issues
 There wasn't too many issues with this. The only thing is the contrast of the LCD which could be changed with a potentiometer and resistors but I did not have a potentiometer with me at the time.
 
