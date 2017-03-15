@@ -19,10 +19,13 @@ The components I will be using are the the SunFounder HC-SR04 Ultrasonic Module,
 The components are connected together as shown in the diagram. 
 
 ### Code
-For the code, I referenced the tutorial for ping and LCD on the official Arduino site. The ping tutorial only had 3 pins total for their ultrasonic sensor so I had to extend it and give it a echo and trigger pin instead of just a ping pin. 
+For the code, I referenced the tutorial for ping and LCD on the official Arduino site. The ping tutorial only had 3 pins total for their ultrasonic sensor so I had to extend it and give it a echo and trigger pin instead of just a ping pin.
+ 
+![](https://github.com/wang-dw/Distance/blob/master/Media/Pin_Code.PNG)
 
 For displaying the distance, I displayed it in inches on one line and centimeters on another. I set it so it would display "Out of Range" if the distance was over 4 meters.
 
+![](https://github.com/wang-dw/Distance/blob/master/Media/Pin_Code.PNG)
 
 ### Issues
 There wasn't too many issues with this. The only thing is the contrast of the LCD which could be changed with a potentiometer and resistors but I did not have a potentiometer with me at the time.
